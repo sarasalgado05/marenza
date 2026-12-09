@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="MARENZA: bienestar integral, nutrición, autocuidado y crecimiento personal.">
+  <title>MARENZA — Tu espacio de bienestar</title>
+  <link rel="icon" href="assets/marenza-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="MARENZA inicio">
+        <span class="brand-mark">m</span>
+        <span>MARENZA</span>
+      </a>
+      <p class="side-caption">TU ESPACIO PERSONAL</p>
+      <nav id="sideNav" class="side-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-page="inicio"><span>⌂</span> Inicio</button>
+        <button class="nav-link" data-page="nutricion"><span>◌</span> Nutrición</button>
+        <button class="nav-link" data-page="planning"><span>▦</span> Planning</button>
+        <button class="nav-link" data-page="progreso"><span>↗</span> Progreso</button>
+        <button class="nav-link" data-page="bienestar"><span>✿</span> Bienestar</button>
+        <button class="nav-link" data-page="aprende"><span>✧</span> Aprende</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="quote-card">
+          <span class="tiny-flower">✿</span>
+          <p>Un espacio para cuidarte a tu manera.</p>
+        </div>
+        <button class="profile-link" data-page="perfil"><span class="avatar">M</span><span><b>Mi espacio</b><small>Perfil y preferencias</small></span><span class="chevron">›</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">m</span> MARENZA</div>
+        <div class="topbar-note">BIENESTAR A TU RITMO</div>
+        <button class="icon-button" id="openAssistant" aria-label="Abrir asistente">✧</button>
+      </header>
+
+      <section class="page active" id="page-inicio">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow" id="todayLabel">TU ESPACIO, TU MOMENTO</p>
+            <h1>Hola<span id="welcomeName">, bienvenida</span>.</h1>
+            <p class="subheading">No tienes que hacerlo todo. Empieza por lo que te haga bien hoy.</p>
+          </div>
+          <div class="welcome-art"><span class="sun">☼</span><span class="art-leaf">〰</span><span class="art-text">make space<br>for yourself</span></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">TU DÍA</p><h2>Un vistazo a tu bienestar</h2></div><span class="date-pill" id="datePill"></span></div>
+        <div class="dashboard-grid">
+          <article class="metric-card sage-card"><div class="card-top"><span>Hidratación</span><span class="metric-icon">滴</span></div><strong id="waterTotal">0 <small>/ 8 vasos</small></strong><div class="progress-track"><span id="waterBar"></span></div><button class="text-action" data-page="bienestar">Registrar agua →</button></article>
+          <article class="metric-card pink-card"><div class="card-top"><span>Cómo te sientes</span><span class="metric-icon">♡</span></div><strong id="moodHome">Sin registrar</strong><p class="card-note">Dedica un momento a escucharte.</p><button class="text-action" data-page="bienestar">Registrar emoción →</button></article>
+          <article class="metric-card cream-card"><div class="card-top"><span>Movimiento</span><span class="metric-icon">↗</span></div><strong id="movementHome">A tu manera</strong><p class="card-note">Elige una actividad que disfrutes.</p><button class="text-action" data-page="planning">Ver planning →</button></article>
+          <article class="metric-card white-card"><div class="card-top"><span>Descanso</span><span class="metric-icon">☾</span></div><strong id="sleepHome">A tu ritmo</strong><p class="card-note">El descanso también cuenta.</p><button class="text-action" data-page="bienestar">Registrar descanso →</button></article>
+        </div>
+        <div class="section-heading lower"><div><p class="eyebrow">PEQUEÑOS PASOS</p><h2>¿Qué te apetece cuidar hoy?</h2></div></div>
+        <div class="quick-grid">
+          <button class="quick-card" data-page="nutricion"><span class="quick-emoji">🥑</span><b>Alimentación</b><small>Ideas y recetas</small></button>
+          <button class="quick-card" data-page="planning"><span class="quick-emoji">✎</span><b>Organizarme</b><small>Un plan flexible</small></button>
+          <button class="quick-card" data-page="bienestar"><span class="quick-emoji">✿</span><b>Autocuidado</b><small>Un momento para mí</small></button>
+          <button class="quick-card" data-page="aprende"><span class="quick-emoji">✧</span><b>Aprender</b><small>Descubrir hábitos</small></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-nutricion">
+        <div class="page-intro"><p class="eyebrow">NUTRICIÓN</p><h1>Alimenta tu bienestar.</h1><p class="subheading">Ideas flexibles para organizar tus comidas y descubrir nuevas recetas.</p></div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-nutri="menu">Mi menú</button><button class="tab" data-nutri="recetas">Recetas</button><button class="tab" data-nutri="despensa">Despensa</button><button class="tab" data-nutri="compra">Lista de compra</button>
+        </div>
+        <div class="subpage active" id="nutri-menu">
+          <div class="panel"><div class="panel-heading"><div><p class="eyebrow">ORGANIZACIÓN FLEXIBLE</p><h2>Planifica tus comidas</h2></div><span class="soft-icon">♡</span></div><p class="muted">Añade tus ideas y cantidades. Puedes cambiar el menú cuando quieras.</p>
+            <form id="mealForm" class="inline-form"><label>Comida<input required name="meal" placeholder="Ej. Comida del mediodía"></label><label>Plato o idea<input required name="dish" placeholder="Ej. Arroz con verduras"></label><label class="quantity-label">Cantidad (g)<input name="grams" type="number" min="0" placeholder="Ej. 150"></label><button class="primary-button">Añadir</button></form>
+            <div id="mealList" class="entry-list empty-state">Todavía no has añadido comidas.</div>
+          </div>
+          <div class="panel soft-panel"><h3>Crea tu plato</h3><p class="muted">Una guía visual orientativa para combinar distintos grupos de alimentos.</p><div class="plate"><div class="plate-half">Verduras y<br>hortalizas</div><div class="plate-quarter">Proteínas</div><div class="plate-quarter other">Cereales y<br>tubérculos</div></div><p class="small-note">Es una guía educativa, no una pauta obligatoria. Adapta tus comidas a tus necesidades y preferencias.</p></div>
+        </div>
+        <div class="subpage" id="nutri-recetas"><div class="panel"><div class="panel-heading"><div><p class="eyebrow">TU RECETARIO</p><h2>Guarda tus recetas</h2></div><span class="soft-icon">♡</span></div><form id="recipeForm" class="stack-form"><label>Nombre de la receta<input name="recipe" required placeholder="Ej. Tostadas con aguacate"></label><label>Ingredientes y cantidades<textarea name="ingredients" rows="3" placeholder="Escribe los ingredientes y sus gramos..."></textarea></label><button class="primary-button">Guardar receta</button></form><div id="recipeList" class="entry-list empty-state">Aún no tienes recetas guardadas.</div></div></div>
+        <div class="subpage" id="nutri-despensa"><div class="panel"><p class="eyebrow">LO QUE TIENES EN CASA</p><h2>Mi despensa</h2><form id="pantryForm" class="inline-form"><label>Alimento<input name="food" required placeholder="Ej. Avena"></label><label>Cantidad<input name="amount" placeholder="Ej. 500 g"></label><button class="primary-button">Añadir</button></form><div id="pantryList" class="entry-list empty-state">Tu despensa está vacía.</div></div></div>
+        <div class="subpage" id="nutri-compra"><div class="panel"><p class="eyebrow">ORGANÍZATE</p><h2>Lista de la compra</h2><form id="shopForm" class="inline-form"><label>Producto<input name="product" required placeholder="Ej. Tomates"></label><label>Cantidad<input name="shopAmount" placeholder="Ej. 4 unidades"></label><button class="primary-button">Añadir</button></form><div id="shopList" class="entry-list empty-state">No tienes productos pendientes.</div></div></div>
+      </section>
+
+      <section class="page" id="page-planning">
+        <div class="page-intro"><p class="eyebrow">PLANNING</p><h1>Organiza sin presionarte.</h1><p class="subheading">Un espacio flexible para tus ideas, hábitos y actividades.</p></div>
+        <div class="panel"><div class="panel-heading"><div><p class="eyebrow">HOY</p><h2>Mi planificación</h2></div><span class="date-pill" id="planningDate"></span></div><form id="planForm" class="inline-form"><label>¿Qué te gustaría hacer?<input name="task" required placeholder="Ej. Salir a caminar"></label><label>Tipo<select name="kind"><option>Bienestar</option><option>Estudio</option><option>Movimiento</option><option>Autocuidado</option><option>Personal</option></select></label><button class="primary-button">Añadir idea</button></form><div id="planList" class="entry-list empty-state">Tu planning está despejado. Puedes añadir algo cuando quieras.</div></div>
+        <div class="panel soft-panel"><h3>Tu movimiento, tus preferencias</h3><p class="muted">Selecciona actividades que te gusten para tenerlas presentes al organizarte.</p><div class="chip-group" id="activityChoices"><button type="button" class="choice-chip">Caminar</button><button type="button" class="choice-chip">Bailar</button><button type="button" class="choice-chip">Nadar</button><button type="button" class="choice-chip">Bicicleta</button><button type="button" class="choice-chip">Fuerza</button><button type="button" class="choice-chip">Pilates</button><button type="button" class="choice-chip">Yoga</button><button type="button" class="choice-chip">Deportes de equipo</button></div><p class="small-note">Tus elecciones se guardan en este dispositivo.</p></div>
+      </section>
+
+      <section class="page" id="page-progreso">
+        <div class="page-intro"><p class="eyebrow">PROGRESO</p><h1>Tu camino, sin comparaciones.</h1><p class="subheading">Registra lo que quieras observar y mira tu evolución con el tiempo.</p></div>
+        <div class="dashboard-grid progress-grid"><article class="metric-card sage-card"><span class="card-top">Registros de bienestar</span><strong id="progressCount">0</strong><p class="card-note">Registros guardados</p></article><article class="metric-card pink-card"><span class="card-top">Hábitos anotados</span><strong id="habitCount">0</strong><p class="card-note">Pequeños pasos registrados</p></article></div>
+        <div class="panel"><p class="eyebrow">TU DIARIO</p><h2>Una reflexión para recordar</h2><form id="reflectionForm" class="stack-form"><label>¿Qué te gustaría guardar de hoy?<textarea name="reflection" rows="4" placeholder="Puedes escribir cómo te has sentido, qué te ha gustado o qué necesitas..."></textarea></label><button class="primary-button">Guardar reflexión</button></form><div id="reflectionList" class="entry-list empty-state">Todavía no hay reflexiones guardadas.</div></div>
+        <div class="panel soft-panel"><h3>Tu evolución</h3><p class="muted">Aquí aparecerán tus datos a medida que los registres. No mostramos estadísticas inventadas.</p><div id="progressTimeline" class="timeline empty-state">Aún no hay suficientes registros para mostrar una evolución.</div></div>
+      </section>
+
+      <section class="page" id="page-bienestar">
+        <div class="page-intro"><p class="eyebrow">BIENESTAR</p><h1>Cuídate por dentro y por fuera.</h1><p class="subheading">Pequeños registros para conocerte mejor, no obligaciones que cumplir.</p></div>
+        <div class="wellbeing-grid">
+          <div class="panel"><span class="well-icon water">≈</span><h2>Hidratación</h2><p class="muted">Registra los vasos de agua que tomes.</p><div class="water-counter"><button id="waterMinus" class="round-button" aria-label="Restar vaso">−</button><strong id="waterNumber">0</strong><button id="waterPlus" class="round-button" aria-label="Añadir vaso">+</button></div><p class="small-note">Objetivo orientativo editable próximamente. Puedes registrar sin perseguir una cifra.</p></div>
+          <div class="panel"><span class="well-icon moon">☾</span><h2>Descanso</h2><p class="muted">Anota cuánto has dormido.</p><form id="sleepForm" class="stack-form"><label>Horas de sueño<input type="number" name="sleep" min="0" max="24" step="0.5" placeholder="Ej. 8"></label><button class="secondary-button">Guardar descanso</button></form><p id="sleepMessage" class="small-note"></p></div>
+          <div class="panel"><span class="well-icon bloom">♡</span><h2>¿Cómo te sientes?</h2><p class="muted">Elige la emoción que mejor describa tu momento.</p><div class="mood-options" id="moodOptions"><button type="button" data-mood="😊 Bien">😊<small>Bien</small></button><button type="button" data-mood="😌 En calma">😌<small>En calma</small></button><button type="button" data-mood="😐 Normal">😐<small>Normal</small></button><button type="button" data-mood="😔 Triste">😔<small>Triste</small></button><button type="button" data-mood="😣 Agobiada">😣<small>Agobiada</small></button></div><p id="moodMessage" class="small-note"></p></div>
+          <div class="panel"><span class="well-icon leaf">✿</span><h2>Mi autocuidado</h2><p class="muted">Anota un momento que hayas dedicado a cuidarte.</p><form id="selfcareForm" class="stack-form"><label>Mi momento<input name="selfcare" placeholder="Ej. Rutina facial, leer, descansar..."></label><button class="secondary-button">Guardar momento</button></form><div id="selfcareList" class="entry-list"></div></div>
+        </div>
+        <div class="panel"><p class="eyebrow">ESPACIO PERSONAL</p><h2>Mis intenciones</h2><form id="intentionForm" class="inline-form"><label>¿Qué quieres tener presente?<input name="intention" placeholder="Ej. Tratarme con paciencia"></label><button class="primary-button">Guardar</button></form><div id="intentionList" class="entry-list empty-state">Todavía no has escrito intenciones.</div></div>
+      </section>
+
+      <section class="page" id="page-aprende">
+        <div class="page-intro"><p class="eyebrow">APRENDE</p><h1>Entender también es cuidarte.</h1><p class="subheading">Información sencilla para conocer mejor tus hábitos y tu bienestar.</p></div>
+        <div class="learn-grid">
+          <article class="learn-card"><span>🥗</span><p class="eyebrow">NUTRICIÓN</p><h2>Combinar alimentos</h2><p>Una alimentación variada permite incorporar distintos nutrientes. Combinar verduras, fuentes de proteína, cereales o tubérculos puede ayudar a crear comidas completas y satisfactorias.</p></article>
+          <article class="learn-card"><span>💧</span><p class="eyebrow">HIDRATACIÓN</p><h2>Escuchar la sed</h2><p>El agua participa en funciones esenciales del organismo. Las necesidades cambian según la actividad, el clima y cada persona; no existe una única cantidad perfecta para todo el mundo.</p></article>
+          <article class="learn-card"><span>☾</span><p class="eyebrow">DESCANSO</p><h2>El valor del sueño</h2><p>Dormir permite recuperarse y favorece la atención, la memoria y la regulación emocional. Mantener horarios regulares puede ayudar a crear una rutina de descanso.</p></article>
+          <article class="learn-card"><span>🌿</span><p class="eyebrow">MOVIMIENTO</p><h2>Encontrar tu forma</h2><p>Caminar, bailar, nadar o practicar un deporte son formas válidas de moverse. Elegir actividades agradables puede facilitar que el movimiento forme parte de la vida diaria.</p></article>
+          <article class="learn-card"><span>♡</span><p class="eyebrow">EMOCIONES</p><h2>Poner nombre a lo que sientes</h2><p>Identificar una emoción puede ayudarte a comprender qué necesitas. No hay emociones incorrectas: puedes observarlas sin juzgarte y buscar apoyo cuando lo necesites.</p></article>
+          <article class="learn-card"><span>✿</span><p class="eyebrow">AUTOCUIDADO</p><h2>Pequeños momentos</h2><p>El autocuidado no tiene que ser complicado. Descansar, poner límites, disfrutar de una afición o pedir ayuda también son formas de cuidarte.</p></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-perfil">
+        <div class="page-intro"><p class="eyebrow">MI ESPACIO</p><h1>Tu perfil personal.</h1><p class="subheading">Adapta MARENZA a tus preferencias.</p></div>
+        <div class="panel"><form id="profileForm" class="stack-form"><label>¿Cómo quieres que te llamemos?<input name="name" placeholder="Tu nombre o apodo"></label><label>¿Qué te gustaría priorizar?<select name="focus"><option>Bienestar general</option><option>Nutrición</option><option>Movimiento</option><option>Descanso</option><option>Autocuidado</option><option>Organización personal</option></select></label><button class="primary-button">Guardar perfil</button></form></div>
+        <div class="panel"><h2>Privacidad y datos</h2><p class="muted">Esta versión guarda tus registros en el almacenamiento local de este navegador. No se sincronizan automáticamente entre dispositivos.</p><button id="exportData" class="secondary-button">Exportar mis datos</button> <button id="clearData" class="danger-button">Borrar todos mis datos</button></div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+    <button class="active" data-page="inicio"><span>⌂</span><small>Inicio</small></button><button data-page="nutricion"><span>◌</span><small>Nutrición</small></button><button data-page="planning"><span>▦</span><small>Planning</small></button><button data-page="progreso"><span>↗</span><small>Progreso</small></button><button data-page="bienestar"><span>✿</span><small>Bienestar</small></button><button data-page="aprende"><span>✧</span><small>Aprende</small></button>
+  </nav>
+
+  <div class="assistant-panel" id="assistantPanel" aria-hidden="true">
+    <div class="assistant-head"><div><span class="assistant-star">✧</span><b>Asistente MARENZA</b><small>Ayuda de demostración</small></div><button id="closeAssistant" aria-label="Cerrar">×</button></div>
+    <div class="assistant-body"><p>¡Hola! Puedo orientarte por las secciones de la aplicación y ayudarte a encontrar dónde registrar tus hábitos.</p><p class="small-note">Esta versión todavía no está conectada a una IA real. No introduzcas información personal sensible.</p></div>
+    <div class="assistant-compose"><input id="assistantInput" placeholder="Escribe una pregunta..." aria-label="Pregunta"><button id="assistantSend">Enviar</button></div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
